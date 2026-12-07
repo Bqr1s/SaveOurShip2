@@ -1,5 +1,4 @@
 Important note: this up to date GitHub version of Save Our Ship 2 works on RimWorld 1.7. Steam SOS 2 is old and doesn't work on 1.7.
-On 1.7, need to use DEV version of Vehicle Framework: https://steamcommunity.com/sharedfiles/filedetails/?id=3522907382
 
 Join Radian Helix Media Discord server to discuss Save Our Ship 2. Invite link: https://discord.gg/GK7nqgu 
 
