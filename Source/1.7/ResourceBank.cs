@@ -186,6 +186,7 @@ namespace SaveOurShip2
 			public static ThingDef Limestone;
 			public static ThingDef Marble;
 
+			[MayRequireIdeology]
 			public static ThingDef PlantPot_Bonsai;
 			public static ThingDef PlantPot;
 
