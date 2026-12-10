@@ -27,7 +27,7 @@ namespace SaveOurShip2
 		public bool failed = false;
 		public bool docked = false;
 		private bool isOuterdoorCached = false;
-		private int outerdoorCheckTick = 0;
+		private int outerdoorCheckTick = -GenDate.TicksPerYear;
 		public Building dockedTo;
 		public Building First;
 		public Building Second;
@@ -165,7 +165,7 @@ namespace SaveOurShip2
 		public override void SpawnSetup(Map map, bool respawningAfterLoad)
 		{
 			// Ship move can change innerdoor to outerdoor by moving said door away from docking clamp
-			outerdoorCheckTick = 0;
+			outerdoorCheckTick = -GenDate.TicksPerYear;
 			mapComp = map.GetComponent<ShipMapComp>();
 			unfoldComp = this.TryGetComp<CompUnfold>();
 			base.SpawnSetup(map, respawningAfterLoad);
