@@ -394,9 +394,8 @@ namespace SaveOurShip2
 								}
 ;
 							},
-							defaultLabel = TranslatorFormattedStringExtensions.Translate("Update tile"),
-							defaultDesc = TranslatorFormattedStringExtensions.Translate("Update tile occupied by spaceship," +
-										"so that it is close to current ship orbital location"),
+							defaultLabel = TranslatorFormattedStringExtensions.Translate("SoS.UpdateShipTile"),
+							defaultDesc = TranslatorFormattedStringExtensions.Translate("SoS.UpdateShipTileDesc"),
 						};
 					}
 				}
