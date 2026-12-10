@@ -306,6 +306,18 @@ namespace SaveOurShip2
 			{
 				AssignMechAIForMechanoidBase();
 			}
+
+			IEnumerable<Thing> all = spaceMap.listerThings.AllThings.ListFullCopy();
+			foreach (Thing t in all)
+			{
+				if (t is Mineable mineable)
+				{
+					// There are 2 issues with factioned minables:
+					// 1. They will give no XP when mined.
+					// 2. Collapsed rocks will be repairable when in home area.
+					mineable.SetFaction(null);
+				}
+			}
 		}
 
 		private void AssignMechAIForMechanoidBase()
