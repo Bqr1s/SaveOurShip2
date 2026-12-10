@@ -10,30 +10,25 @@ https://github.com/KentHaeger/SaveOurShip2
 Up to date maintained Guthub version:
 https://github.com/Bqr1s/SaveOurShip2
 
-Save Our Ship 2.8 Tactical Update
-Featuring new accuracy system:
-- Ships can now completely dodge enemy shots. Small and fast ships have much better chances to dodge than large slow ships.
-- Dodge chance depends hugely on Thrust to Weight Ratio. Large cruisers won't dodge, but small fighters will.
-- Now there is use for manning pilot console in battle! Pilot intellectual skill will increase dodge chance.
-- Dodge chance also depends on weapon range. It is much easier to dodge railgun shots than cannon shots.
-- For shots that weren't dodged completely, weapon accuracy now varies greatly. Mechanics are similar to dodge chance.
-- There is Odyssey integration for new mechanics. Pilot Assistant on player ship pilot will give dodge bonus.
-- Odyssey gravship can land in SOS 2 space, can be built/upgraded there too. Vacuum gear, implants, genes are also compatible.
-- Odyssey compatibility is not final yet.
+Save Our Ship 2.9 Update: Ramming Speed!
+-Updated for RimWorld 1.7! You'll notice significantly improved ship-battle performance on the new Waylith engine.
+-Full Odyssey compatibility. Gravship buildings such as fuel optimizers and pilot subpersona cores now provide benefits to SoS2 ships. Gravships can reach SoS2 space, so if you'd like to maintain a starship in orbit and use the gravship to explore the planet below, both systems now play nicely with each other.
+-Ships can now ram each other when they get close enough. The new collision damage system calculates impact points, gradual damage falloff with range, minimum impact speed, and a 12-second collision cooldown. Ramming can be disabled if the player prefers.
+-Many QoL features and bugfixes
 
 SoS2's return would not have been possible without the tireless work of community volunteers. Featuring user-created ship designs, major community maintenance updates, and more, SoS2 owes thanks to:
 
-2.7 and 2.8 Maintainer: Boris (Bqr1s on Github)
+2.7-2.9 Maintainer: Boris (Bqr1s on Github)
 
-Testers: Dreamingofstarlight(Lunarium), I Forgot, Sym/Grimmy, Clever Ape, Dragoncri, Epoch_soc, Doubleface1369, Stylish, Splinter, TheGruntBox, Zeah, Svanovsky, Rappers101, Pikita, the pelusho, Destro, Djrvywfbjr, Ms Mommy Memer, Zym, Balarak, H.G., touhou_lover, Alerios, paradox, Grimdoll, Mintcat, Belinko, phrog, Lucius, Ariel, Leblanche, Ambir, tenmei, Obviously Evil, Djohaal
+Testers: Dreamingofstarlight(Lunarium), I Forgot, Sym/Grimmy, Clever Ape, Dragoncri, Epoch_soc, Doubleface1369, Stylish, Splinter, TheGruntBox, Zeah, Svanovsky, Rappers101, Pikita, the pelusho, Destro, Djrvywfbjr, Ms Mommy Memer, Zym, Balarak, H.G., touhou_lover, Alerios, paradox, Grimdoll, Mintcat, Belinko, June, Adeptus, phrog, Lucius, Ariel, Leblanche, Obviously Evil, Djohaal, Shiori, Kay Rique, Nighzmarquls, Zades, Imam for si qi, Rowan Skye, tenmei, Ambir, Grimdoll, Cyber!, Nosorog312, deadman21565, Desert_Dragon, Creiss, Caigoomballou, NerffffF, Majora, Marek
 
-Submod Support: Ms Mommy Memer, I Forgot, Cruel Moose, thamuzz and Belinko
-		
-Contributors: Boris, SonicTHI, Owlchemist, Oskar Potocki, Thamuzz1331, Trollam, K', Sarg, Karim, Saakra, Revolus, MatthewTeply, dkargin, HG, Morphium, Halno, Argón, DianaWinters, UrbanMonkey, M.A.G.Gen., Epicguru, sdanchenko, m00nl1ght-dev, Shinrar, Hanssen, Rimworld Mod Korean, Cruel Moose
+Submod Support: Ms Mommy Memer, I Forgot, Cruel Moose, thamuzz, Belinko, June, Adeptus
 
-Shipwrights: Oninnaise, VVither_Skeleton, (Insert Boi here), AlfadorZero, choppytehbear, Dammerung, Foxtrot, Inert, Jameson, Moonshine Dusk
-		
-OG Testing Squad: Buns Buns Cat, Phsarjk, i am has yes, Fuji, Reviire, Ian, Generic Scout, Waipa, Xanthos, BUTTERSKY, firethestars, Haldicar, jamhax, Jenden, maraworf, Red_Bunny, rostock, sprocket, El Jojo, Zahc, Dutchman, Zero Jackal, Tiberiumkyle, swordspell, Shabm, Kasodus, Red_Bunny, melandor, Madman, Jenden, Insert Witty Joke, Ifailatgaming, Capitão Escarlate, Bunkier, Bumblybear, Bubbadoge, Abraxas, Rage Nova, twsta, transcendant, thecaffiend, Manifold Paradox, WhiteGiverMa, Gago, Nerevarest</description>
+Contributors: Boris, SonicTHI, Owlchemist, Oskar Potocki, Thamuzz1331, Trollam, K', Sarg, Karim, Saakra, Revolus, MatthewTeply, dkargin, HG, Morphium, Halno, Argón, DianaWinters, UrbanMonkey, M.A.G.Gen., Epicguru, sdanchenko, m00nl1ght-dev, Shinrar, Hanssen, Rimworld Mod Korean, Cruel Moose, Determinism Carl, Dreamingofstarlight(Lunarium), I Forgot, Sym/Grimmy, Clever Ape, Arellsk, SaltyKarl, masakitenchi, quicksilverfox, Kay Rique
+
+Shipwrights: Oninnaise, VVither_Skeleton, (Insert Boi here), AlfadorZero, choppytehbear, Dammerung, Foxtrot, Inert, Jameson, Moonshine Dusk, (2.9: Cruel Moose)
+
+OG Testing Squad: Buns Buns Cat, Phsarjk, i am has yes, Fuji, Reviire, Ian, Generic Scout, Waipa, Xanthos, BUTTERSKY, firethestars, Haldicar, jamhax, Jenden, maraworf, Red_Bunny, rostock, sprocket, El Jojo, Zahc, Dutchman, Zero Jackal, Tiberiumkyle, swordspell, Shabm, Kasodus, Red_Bunny, melandor, Madman, Jenden, Insert Witty Joke, Ifailatgaming, Capitão Escarlate, Bunkier, Bumblybear, Bubbadoge</description>
 	<url>https://github.com/Bqr1s/SaveOurShip2</url>
 	<supportedVersions>
 		<li>1.0</li>
