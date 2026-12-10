@@ -41,7 +41,7 @@
 		  <Private>False</Private>
 		</Reference>		
 		<Reference Include="SmashTools">
-		  <HintPath>..\..\..\..\..\..\workshop\content\294100\3014915404\1.7\Assemblies\SmashTools.dll</HintPath>
+		  <HintPath>..\..\..\..\..\..\workshop\content\294100\3522907382\1.7\Assemblies\SmashTools.dll</HintPath>
 		  <Private>False</Private>
 		</Reference>
 		<Reference Include="UnityStubs">
@@ -49,7 +49,7 @@
 		  <Private>False</Private>
 		</Reference>
 		<Reference Include="Vehicles">
-		  <HintPath>..\..\..\..\..\..\workshop\content\294100\3014915404\1.7\Assemblies\Vehicles.dll</HintPath>
+		  <HintPath>..\..\..\..\..\..\workshop\content\294100\3522907382\1.7\Assemblies\Vehicles.dll</HintPath>
 		  <Private>False</Private>
 		</Reference>
 		<Reference Include="Waylith">
