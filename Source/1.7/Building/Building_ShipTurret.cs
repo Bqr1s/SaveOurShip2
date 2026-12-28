@@ -347,7 +347,7 @@ namespace SaveOurShip2
 											PointDefenseMode = false;
 									}
 								}
-								if (pdActive && PointDefenseMode)
+								if (pdActive && PointDefenseMode && burstCooldownTicksLeft == 0)
 								{
 									if (Find.TickManager.TicksGame > mapComp.lastPDTick + 10 && !holdFire)
 										BeginBurst();
