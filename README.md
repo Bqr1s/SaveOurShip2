@@ -16,7 +16,7 @@ SoS2's return would not have been possible without the tireless work of communit
 
 2.7-2.9 Maintainer: Boris (Bqr1s on Github)
 
-Testers: Dreamingofstarlight(Lunarium), I Forgot, Sym/Grimmy, Clever Ape, Dragoncri, Epoch_soc, Doubleface1369, Stylish, Splinter, TheGruntBox, Zeah, Svanovsky, Rappers101, Pikita, the pelusho, Destro, Djrvywfbjr, Ms Mommy Memer, Zym, Balarak, H.G., touhou_lover, Alerios, paradox, Grimdoll, Mintcat, Belinko, June, Adeptus, phrog, Lucius, Ariel, Leblanche, Obviously Evil, Djohaal, Shiori, Kay Rique, Nighzmarquls, Zades, Imam for si qi, Rowan Skye, tenmei, Ambir, Grimdoll, Cyber!, Nosorog312, deadman21565, Desert_Dragon, Creiss, Caigoomballou, NerffffF, Majora, Marek
+Testers: Dreamingofstarlight(Lunarium), I Forgot, Sym/Grimmy, Clever Ape, Dragoncri, Epoch_soc, Doubleface1369, Stylish, Splinter, TheGruntBox, Zeah, Svanovsky, Rappers101, Pikita, the pelusho, Destro, Djrvywfbjr, Ms Mommy Memer, Zym, Balarak, H.G., touhou_lover, Alerios, paradox, Grimdoll, Mintcat, Belinko, June, Adeptus, phrog, Lucius, Ariel, Leblanche, Obviously Evil, Djohaal, Shiori, Kay Rique, Nighzmarquls, Zades, Imam for si qi, Rowan Skye, tenmei, Ambir, Grimdoll, Cyber!, Nosorog312, deadman21565, Desert_Dragon, Creiss, Caigoomballou, NerffffF, Majora, Marek, Shanzival
 
 Submod Support: Ms Mommy Memer, I Forgot, Cruel Moose, thamuzz, Belinko, June, Adeptus
 
